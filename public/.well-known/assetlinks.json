@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.pizza_empire_3d.twa",
+        "sha256_cert_fingerprints": ["90:DA:60:91:1B:4D:D7:7B:79:48:ED:BE:BD:98:9A:23:C1:C6:1E:21:3F:86:52:82:26:99:46:99:C0:91:53:D6"]
+      }
+    }]
