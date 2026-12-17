@@ -1,0 +1,6 @@
+{
+  "name": "Pizza Empire 3D",
+  "description": "Colorful 3D low-poly pizza restaurant tycoon game built with Three.js and React.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
